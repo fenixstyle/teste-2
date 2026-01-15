@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Lendas do Éter - RPG Procedural",
+  "description": "Um RPG de mesa procedural com narrador por voz, onde suas escolhas moldam a história em tempo real.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
